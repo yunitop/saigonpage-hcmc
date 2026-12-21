@@ -55,4 +55,10 @@ python3 -m http.server 4173
 
 ## 검증
 
-`work/saigonpage-verify/verify.mjs` — Playwright(headless Chromium)로 라이브 URL에서 데스크톱(1440×900)·모바일(375×812) 렌더링, KO/VI/EN 전환, 2개 데모의 6가지 기능, 랜드페이지 신청 폼(Gmail/Zalo/Kakao 링크 생성)을 검사한다.
+`work/saigonpage-hcmc-verify/verify.mjs` — Playwright(headless Chromium)로 라이브 URL에서 데스크톱(1440×900)·모바일(375×812) 렌더링, KO/VI/EN 전환, 2개 데모의 6가지 기능, 랜드페이지 신청 폼(Gmail/Zalo/Kakao 링크 생성)을 검사한다. 로컬 결과 105/105 · 라이브 결과 105/105 통과.
+
+```bash
+cd work/saigonpage-hcmc-verify
+LD_LIBRARY_PATH=/workspace/.tools/sysroot/usr/lib/x86_64-linux-gnu \
+  /workspace/.tools/node-v20.18.1-linux-x64/bin/node verify.mjs --url https://saigonpage-hcmc.vercel.app --no-shots
+```
