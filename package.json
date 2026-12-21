@@ -2,7 +2,7 @@
   "name": "saigonpage-hcmc",
   "version": "1.0.0",
   "private": true,
-  "description": "SaigonPage by DESIGNGAGE — 3-language mini homepage landing page and live demos for Ho Chi Minh City small businesses",
+  "description": "SaigonPage — 3-language mini homepage landing page and live demos for small businesses across Vietnam",
   "scripts": {
     "dev": "python3 -m http.server 4173"
   }

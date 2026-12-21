@@ -1,4 +1,4 @@
-/* SaigonPage by DESIGNGAGE — landing page styles */
+/* SaigonPage — landing page styles */
 :root{
   --bg:#FAF6EF; --bg-alt:#F3ECDF; --card:#FFFFFF; --card-soft:#FFFDF8;
   --ink:#17251F; --ink-2:#51605A; --ink-3:#7C8984;
@@ -158,6 +158,28 @@ section[id]{scroll-margin-top:84px}
 .demo-link{align-self:flex-start;margin-top:8px}
 .demo-link::after{content:"";position:absolute;inset:0}
 
+/* showcase */
+.showcase-benefit{display:flex;align-items:flex-start;gap:12px;background:var(--accent-soft);border:1px solid #F3C4B8;border-radius:var(--r-md);padding:16px 18px;margin-bottom:24px}
+.showcase-benefit .sb-ico{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800;line-height:1}
+.showcase-benefit p{font-size:15px;font-weight:700;color:#8F2A17;line-height:1.5}
+.showcase-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,320px));justify-content:center;gap:22px}
+.showcase-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.showcase-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.showcase-media{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#111}
+.showcase-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.showcase-card:hover .showcase-media img{transform:scale(1.04)}
+.showcase-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.36))}
+.showcase-badge{position:absolute;top:12px;left:12px;z-index:2;background:#fff;color:var(--accent-2);font-size:10.5px;font-weight:800;letter-spacing:.08em;padding:6px 10px;border-radius:999px}
+.showcase-badge::before{content:"● ";color:var(--accent)}
+.showcase-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.showcase-tags{display:flex;flex-wrap:wrap;gap:6px}
+.showcase-tag{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.01em;padding:5px 10px;border-radius:999px;background:var(--bg-alt);color:var(--ink-2);white-space:nowrap}
+.showcase-tag.is-region{background:var(--accent-soft);color:var(--accent-2)}
+.showcase-body h3{font-size:20px;font-weight:800;letter-spacing:-.02em}
+.showcase-body p{font-size:14px;color:var(--ink-2);flex:1}
+.showcase-link{align-self:flex-start;margin-top:6px}
+.showcase-more{display:flex;justify-content:center;margin-top:24px}
+
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
 .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 24px;position:relative}
@@ -214,7 +236,7 @@ input[aria-invalid="true"]{border-color:#D33A2C;box-shadow:0 0 0 4px rgba(211,58
 .seg input:checked + span{background:var(--ink);color:#FFF7EF}
 .seg input:focus-visible + span{outline:3px solid rgba(228,82,58,.5)}
 .form-error{background:#FDECEA;color:#9E2418;border:1px solid #F3C1BB;border-radius:12px;padding:11px 14px;font-size:13.5px;font-weight:600}
-.send-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.send-row{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .send-btn{border-radius:13px;padding:14px 12px;font-size:14.5px;white-space:normal;line-height:1.25}
 .send-btn .ch-ico{display:inline-flex;flex-shrink:0}
 .btn-kakao{background:var(--kakao);color:var(--kakao-ink);border-color:#EBD400}
@@ -284,7 +306,7 @@ input[aria-invalid="true"]{border-color:#D33A2C;box-shadow:0 0 0 4px rgba(211,58
   .fb-1{left:-4px;top:6px}
   .fb-2{right:-4px;bottom:36px}
   .fb-3{top:42%;left:-12px}
-  .feature-grid,.demo-grid,.steps,.price-grid{grid-template-columns:1fr}
+  .feature-grid,.demo-grid,.showcase-grid,.steps,.price-grid{grid-template-columns:1fr}
   .step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%)}
   .plan-opts{grid-template-columns:1fr}
   .contact-row{flex-direction:column}

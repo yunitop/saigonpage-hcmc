@@ -1,4 +1,4 @@
-/* SaigonPage by DESIGNGAGE — live demo shop page engine (vanilla JS, no dependencies) */
+/* SaigonPage — live demo shop page engine (vanilla JS, no dependencies) */
 (function () {
   'use strict';
   var S = window.SHOP_DATA;
@@ -6,8 +6,6 @@
 
   var CONTACT = {
     gmail: 'yunitop@gmail.com',
-    zaloIntl: '84902752485',
-    zaloUrl: 'https://zalo.me/84902752485',
     kakaoId: 'yunitop30',
     kakaoUrl: 'https://pf.kakao.com/_cxlxibX/chat'
   };
@@ -32,7 +30,7 @@
       secMenuKicker: 'MENU & PRICES', secMenuTitle: '메뉴 · 가격표', secMenuSub: '카테고리를 눌러 메뉴와 가격을 확인하세요. 가격은 베트남 동(₫) 기준입니다.',
       catAll: '전체', bookThis: '이 메뉴로 예약', minutes: '{n}분',
       secGalleryKicker: 'GALLERY', secGalleryTitle: '사진 갤러리', secGallerySub: '사진을 누르면 크게 볼 수 있어요.',
-      secBookKicker: 'BOOKING', secBookTitle: '30초 예약 · 문의', secBookSub: '필요한 것만 고르고 아래 버튼을 누르면 카톡 · Zalo · Gmail로 바로 전달됩니다.',
+      secBookKicker: 'BOOKING', secBookTitle: '30초 예약 · 문의', secBookSub: '필요한 것만 고르고 아래 버튼을 누르면 카톡 · Gmail로 바로 전달됩니다.',
       bookStepsBook: '① 메뉴·시술 ② 날짜·시간 ③ 연락처', bookStepsBbq: '① 인원·좌석 ② 날짜·시간 ③ 연락처', bookStepsAsk: '① 연락처 ② 문의 내용',
       modeBook: '예약', modeAsk: '문의',
       lblService: '시술 선택', phService: '시술을 선택해 주세요', lblPeople: '인원', lblSeat: '좌석', lblDate: '날짜', lblTime: '시간',
@@ -47,9 +45,9 @@
       btnReview: '예약 내용 확인 →', btnReviewAsk: '문의 내용 확인 →',
       errService: '시술을 선택해 주세요.', errSlot: '날짜와 시간을 선택해 주세요.', errName: '성함을 입력해 주세요.', errContact: '연락처를 입력해 주세요.', errMessage: '문의 내용을 입력해 주세요.',
       summaryTitle: '보낼 내용', summaryHint: '아래 버튼 중 하나를 누르면 내용이 복사되고 해당 앱이 열립니다.',
-      sendKakao: '카톡으로 보내기', sendZalo: 'Zalo로 보내기', sendGmail: 'Gmail로 보내기',
+      sendKakao: '카톡으로 보내기', sendGmail: 'Gmail로 보내기',
       editBtn: '다시 수정', copyBtn: '내용 복사', copiedBtn: '복사됨 ✓',
-      demoRoute: '데모라서 예약·문의는 SaigonPage 담당자(yunitop30 · 090.275.2485 · yunitop@gmail.com)에게 전달됩니다. 실제 가게 페이지에서는 사장님의 카톡·Zalo·Gmail로 바로 전송됩니다.',
+      demoRoute: '데모라서 예약·문의는 SaigonPage 담당자(yunitop30 · yunitop@gmail.com)에게 전달됩니다. 실제 가게 페이지에서는 사장님의 카톡·Zalo·Gmail로 바로 전송됩니다.',
       toastCopy: '내용을 복사했어요. 열린 창에 붙여넣고 전송을 눌러 주세요.', toastGmail: 'Gmail 작성 창을 열었어요. 확인 후 전송을 눌러 주세요.', toastPopup: '새 창이 차단됐다면 주소창에서 팝업을 허용해 주세요.',
       grabToast: '그랩에 붙여넣을 주소를 복사했어요.',
       msgHeadBook: '【SaigonPage 데모 예약 — {shop}】', msgHeadAsk: '【SaigonPage 데모 문의 — {shop}】',
@@ -63,7 +61,7 @@
       qrDownload: 'QR 이미지 다운로드 (PNG)', qrDemoNote: '데모에서는 QR이 이 데모 페이지 주소로 연결됩니다.',
       reviewBtn: '구글 리뷰 남기기', reviewNote: '실제 가게 페이지에서는 가게의 구글 비즈니스 프로필 리뷰 링크로 연결됩니다.',
       mapArtAria: '약도', lightboxClose: '닫기',
-      footerMade: 'SaigonPage by DESIGNGAGE가 만든 데모 페이지입니다. 실제 가게에서는 사장님 이름·로고·사진·채널로 바뀝니다.',
+      footerMade: 'SaigonPage가 만든 데모 페이지입니다. 실제 가게에서는 사장님 이름·로고·사진·채널로 바뀝니다.',
       footerCta: '이런 페이지가 필요하세요? 30초 제작 신청 →', footBack: 'SaigonPage 소개로',
       demoWord: 'SaigonPage 데모'
     },
@@ -75,7 +73,7 @@
       secMenuKicker: 'MENU & PRICES', secMenuTitle: 'Thực đơn · Bảng giá', secMenuSub: 'Chạm danh mục để xem món và giá. Giá tính bằng VND (₫).',
       catAll: 'Tất cả', bookThis: 'Đặt dịch vụ này', minutes: '{n} phút',
       secGalleryKicker: 'GALLERY', secGalleryTitle: 'Thư viện ảnh', secGallerySub: 'Chạm vào ảnh để xem lớn.',
-      secBookKicker: 'BOOKING', secBookTitle: 'Đặt lịch · Hỏi đáp 30 giây', secBookSub: 'Chọn những gì cần rồi bấm nút bên dưới — nội dung gửi ngay qua KakaoTalk · Zalo · Gmail.',
+      secBookKicker: 'BOOKING', secBookTitle: 'Đặt lịch · Hỏi đáp 30 giây', secBookSub: 'Chọn những gì cần rồi bấm nút bên dưới — nội dung gửi ngay qua KakaoTalk · Gmail.',
       bookStepsBook: '① Dịch vụ ② Ngày · giờ ③ Liên hệ', bookStepsBbq: '① Số khách · chỗ ngồi ② Ngày · giờ ③ Liên hệ', bookStepsAsk: '① Liên hệ ② Nội dung',
       modeBook: 'Đặt lịch', modeAsk: 'Hỏi đáp',
       lblService: 'Chọn dịch vụ', phService: 'Chọn một dịch vụ', lblPeople: 'Số khách', lblSeat: 'Chỗ ngồi', lblDate: 'Ngày', lblTime: 'Giờ',
@@ -90,9 +88,9 @@
       btnReview: 'Xem lại nội dung →', btnReviewAsk: 'Xem lại nội dung →',
       errService: 'Vui lòng chọn dịch vụ.', errSlot: 'Vui lòng chọn ngày và giờ.', errName: 'Vui lòng nhập họ tên.', errContact: 'Vui lòng nhập thông tin liên hệ.', errMessage: 'Vui lòng nhập nội dung.',
       summaryTitle: 'Nội dung gửi', summaryHint: 'Chạm một kênh bên dưới — nội dung được sao chép và ứng dụng mở ra.',
-      sendKakao: 'Gửi qua KakaoTalk', sendZalo: 'Gửi qua Zalo', sendGmail: 'Gửi qua Gmail',
+      sendKakao: 'Gửi qua KakaoTalk', sendGmail: 'Gửi qua Gmail',
       editBtn: 'Sửa lại', copyBtn: 'Sao chép', copiedBtn: 'Đã sao chép ✓',
-      demoRoute: 'Đây là bản demo nên nội dung được gửi đến SaigonPage (yunitop30 · 090.275.2485 · yunitop@gmail.com). Trên trang thật, nội dung gửi thẳng đến kênh KakaoTalk · Zalo · Gmail của tiệm.',
+      demoRoute: 'Đây là bản demo nên nội dung được gửi đến SaigonPage (yunitop30 · yunitop@gmail.com). Trên trang thật, nội dung gửi thẳng đến kênh KakaoTalk · Zalo · Gmail của tiệm.',
       toastCopy: 'Đã sao chép. Dán vào cửa sổ vừa mở và bấm gửi nhé.', toastGmail: 'Đã mở Gmail với nội dung điền sẵn. Kiểm tra rồi bấm gửi.', toastPopup: 'Nếu cửa sổ mới không mở, hãy cho phép tiện ích bật lên (pop-up).',
       grabToast: 'Đã sao chép địa chỉ để dán vào Grab.',
       msgHeadBook: '【SaigonPage — Đặt lịch demo — {shop}】', msgHeadAsk: '【SaigonPage — Hỏi đáp demo — {shop}】',
@@ -106,7 +104,7 @@
       qrDownload: 'Tải ảnh QR (PNG)', qrDemoNote: 'Trong bản demo, QR mở đúng trang demo này.',
       reviewBtn: 'Viết đánh giá Google', reviewNote: 'Trên trang thật, nút này mở link đánh giá Google Business Profile của tiệm.',
       mapArtAria: 'Sơ đồ', lightboxClose: 'Đóng',
-      footerMade: 'Trang demo do SaigonPage by DESIGNGAGE làm. Trang thật sẽ mang tên, logo, ảnh và kênh liên hệ của tiệm bạn.',
+      footerMade: 'Trang demo do SaigonPage làm. Trang thật sẽ mang tên, logo, ảnh và kênh liên hệ của tiệm bạn.',
       footerCta: 'Cần trang như thế này? Đăng ký làm trong 30 giây →', footBack: 'Về trang SaigonPage',
       demoWord: 'SaigonPage Demo'
     },
@@ -118,7 +116,7 @@
       secMenuKicker: 'MENU & PRICES', secMenuTitle: 'Menu · Prices', secMenuSub: 'Tap a category to browse items and prices. Prices are in VND (₫).',
       catAll: 'All', bookThis: 'Book this', minutes: '{n} min',
       secGalleryKicker: 'GALLERY', secGalleryTitle: 'Photo gallery', secGallerySub: 'Tap a photo to view it larger.',
-      secBookKicker: 'BOOKING', secBookTitle: 'Book or ask in 30 seconds', secBookSub: 'Pick what you need and tap the button below — your message goes straight to KakaoTalk · Zalo · Gmail.',
+      secBookKicker: 'BOOKING', secBookTitle: 'Book or ask in 30 seconds', secBookSub: 'Pick what you need and tap the button below — your message goes straight to KakaoTalk · Gmail.',
       bookStepsBook: '① Service ② Date · time ③ Contact', bookStepsBbq: '① Guests · seat ② Date · time ③ Contact', bookStepsAsk: '① Contact ② Message',
       modeBook: 'Booking', modeAsk: 'Inquiry',
       lblService: 'Choose a service', phService: 'Select a service', lblPeople: 'Guests', lblSeat: 'Seating', lblDate: 'Date', lblTime: 'Time',
@@ -133,9 +131,9 @@
       btnReview: 'Review booking →', btnReviewAsk: 'Review inquiry →',
       errService: 'Please choose a service.', errSlot: 'Please pick a date and time.', errName: 'Please enter your name.', errContact: 'Please enter your contact.', errMessage: 'Please enter your message.',
       summaryTitle: 'Message to send', summaryHint: 'Tap one channel below — your message is copied and the app opens.',
-      sendKakao: 'Send via KakaoTalk', sendZalo: 'Send via Zalo', sendGmail: 'Send via Gmail',
+      sendKakao: 'Send via KakaoTalk', sendGmail: 'Send via Gmail',
       editBtn: 'Edit', copyBtn: 'Copy message', copiedBtn: 'Copied ✓',
-      demoRoute: 'This is a demo, so bookings are sent to SaigonPage (yunitop30 · 090.275.2485 · yunitop@gmail.com). On a real page they go straight to your own KakaoTalk · Zalo · Gmail.',
+      demoRoute: 'This is a demo, so bookings are sent to SaigonPage (yunitop30 · yunitop@gmail.com). On a real page they go straight to your own KakaoTalk · Zalo · Gmail.',
       toastCopy: 'Copied. Paste it into the window that opened and hit send.', toastGmail: 'Gmail compose opened with your message. Review and send.', toastPopup: 'If no window opened, allow pop-ups for this site.',
       grabToast: 'Grab address copied to clipboard.',
       msgHeadBook: '【SaigonPage demo booking — {shop}】', msgHeadAsk: '【SaigonPage demo inquiry — {shop}】',
@@ -149,7 +147,7 @@
       qrDownload: 'Download QR image (PNG)', qrDemoNote: 'In this demo the QR opens this demo page.',
       reviewBtn: 'Leave a Google review', reviewNote: 'On a real page this button opens the shop’s Google Business Profile review link.',
       mapArtAria: 'Map illustration', lightboxClose: 'Close',
-      footerMade: 'Demo page built by SaigonPage by DESIGNGAGE. A real page carries your shop name, logo, photos and channels.',
+      footerMade: 'Demo page built by SaigonPage. A real page carries your shop name, logo, photos and channels.',
       footerCta: 'Want a page like this? Apply in 30 seconds →', footBack: 'Back to SaigonPage',
       demoWord: 'SaigonPage Demo'
     }
@@ -186,7 +184,7 @@
     return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + ' ₫';
   }
 
-  /* ───────── date / time (Ho Chi Minh, UTC+7) ───────── */
+  /* ───────── date / time (Vietnam, UTC+7) ───────── */
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function toMin(hhmm) { var p = hhmm.split(':'); return Number(p[0]) * 60 + Number(p[1]); }
   function fmtMin(m) { return pad(Math.floor(m / 60)) + ':' + pad(m % 60); }
@@ -594,7 +592,6 @@
       '<pre class="msg-box" id="summaryMsg">' + esc(state.summary) + '</pre>' +
       '<div class="send-row">' +
         '<button class="btn btn-kakao" type="button" data-act="send" data-ch="kakao">' + esc(t('sendKakao')) + '</button>' +
-        '<button class="btn btn-zalo" type="button" data-act="send" data-ch="zalo">' + esc(t('sendZalo')) + '</button>' +
         '<button class="btn btn-gmail" type="button" data-act="send" data-ch="gmail">' + esc(t('sendGmail')) + '</button>' +
       '</div>' +
       '<div class="summary-foot">' +
@@ -828,7 +825,7 @@
   function onSend(ch) {
     var msg = state.summary;
     if (!msg) return;
-    var url = ch === 'gmail' ? mailUrl(msg) : ch === 'zalo' ? CONTACT.zaloUrl : CONTACT.kakaoUrl;
+    var url = ch === 'gmail' ? mailUrl(msg) : CONTACT.kakaoUrl;
     window.open(url, '_blank', 'noopener');
     if (ch === 'gmail') toast(t('toastGmail'));
     else copyText(msg).then(function (ok) { toast(ok ? t('toastCopy') : t('toastPopup')); });
