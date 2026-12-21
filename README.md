@@ -57,7 +57,7 @@ python3 -m http.server 4173
 
 ## 검증
 
-`work/saigonpage-hcmc-verify/verify.mjs` — Playwright(headless Chromium)로 라이브 URL에서 데스크톱(1440×900)·모바일(375×812) 렌더링, KO/VI/EN 전환, 2개 데모의 6가지 기능, 랜드페이지 신청 폼(Gmail/Kakao 링크 생성)과 브랜드·지역 문구(베트남 전역, 회사명·전화번호·주소·Zalo 링크 미노출)를 검사한다.
+`work/saigonpage-hcmc-verify/verify.mjs` — Playwright(headless Chromium)로 라이브 URL에서 데스크톱(1440×900)·모바일(375×812) 렌더링, KO/VI/EN 전환, 2개 데모의 6가지 기능, 랜드페이지 신청 폼(Gmail/Kakao 링크 생성), 입점 매장 홍보관(카드 2곳·지역/업종 태그·혜택 문구·KO/VI/EN 전환), 브랜드·지역 문구(베트남 전역, 회사명·전화번호·주소·Zalo 링크 미노출)를 검사한다. 로컬 결과 128/128 · 라이브 결과 128/128 통과.
 
 ```bash
 cd work/saigonpage-hcmc-verify
